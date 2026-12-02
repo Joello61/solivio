@@ -1,7 +1,7 @@
 # Service de sauvegarde (docker-compose.yml, service "backup").
 # Meme image de base que la base de donnees : pg_dump a toujours la version majeure
 # du serveur.
-FROM postgres:18-alpine
+FROM postgres:19-alpine
 
 RUN apk add --no-cache curl gnupg rclone supercronic tzdata
 
